@@ -39,15 +39,15 @@ Admin has full control over products, categories, orders, customers, FAQs and fe
 
 | Home Page | Products Page |
 |-----------|---------------|
-| ![Home](screenshots/home.png) | ![Products](screenshots/product.png) |
+| ![Home](screenshots/home.png) | ![Products](screenshots/products.png) |
 
 | Product Details | Shopping Cart |
 |-----------------|---------------|
-| ![View Details](screenshots/viewdetails.png) | ![Cart](screenshots/cart.png) |
+| ![View Details](screenshots/view-details.png) | ![Cart](screenshots/cart.png) |
 
 | Checkout | Order Success |
 |----------|---------------|
-| ![Checkout](screenshots/processed%20to%20checkout.png) | ![Order Placed](screenshots/order.png) |
+| ![Checkout](screenshots/checkout.png) | ![Order Placed](screenshots/order-success.png) |
 
 | Track Order | Feedback |
 |-------------|----------|
@@ -65,23 +65,22 @@ Admin has full control over products, categories, orders, customers, FAQs and fe
 
 | Admin Login | Dashboard |
 |-------------|-----------|
-| ![Admin Login](screenshots/adminlogin.png) | ![Dashboard](screenshots/admindashboard.png) |
+| ![Admin Login](screenshots/admin-login.png) | ![Dashboard](screenshots/admin-dashboard.png) |
 
 | Add Product | Manage Products |
 |-------------|-----------------|
-| ![Add Product](screenshots/add%20product.png) | ![Manage Products](screenshots/manageproduct.png) |
+| ![Add Product](screenshots/add-product.png) | ![Manage Products](screenshots/manage-products.png) |
 
 | Manage Categories | Manage Orders |
 |-------------------|---------------|
-| ![Categories](screenshots/categories.png) | ![Orders](screenshots/ordermanage.png) |
+| ![Categories](screenshots/categories.png) | ![Orders](screenshots/manage-orders.png) |
 
 | Manage Customers | Manage FAQs |
 |------------------|-------------|
-| ![Customers](screenshots/customer.png) | ![Manage FAQs](screenshots/faqsmanage.png) |
+| ![Customers](screenshots/customers.png) | ![Manage FAQs](screenshots/manage-faqs.png) |
 
 | Customer Feedback |
 |-------------------|
-| ![Feedback Manage](screenshots/feedbackmanage.png) |
-
+| ![Feedback Manage](screenshots/manage-feedback.png) |
 ---
 
